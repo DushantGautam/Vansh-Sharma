@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio of Vansh Sharma, a web developer in Dehradun building PHP, MySQLi, JavaScript, and responsive web applications."
+    />
+    <meta property="og:title" content="Vansh Sharma | Web Developer" />
+    <meta
+      property="og:description"
+      content="PHP, MySQLi, JavaScript, and responsive web application portfolio."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <title>Vansh Sharma | Web Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="#home">VS</a
+        ><button class="nav-toggle" aria-expanded="false" aria-controls="menu">
+          <span class="sr-only">Toggle navigation</span><i></i><i></i>
+        </button>
+        <div class="nav-menu" id="menu">
+          <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a
+          ><a href="#projects">Projects</a><a href="#education">Education</a
+          ><a href="#contact">Contact</a>
+        </div>
+        <a class="button small desktop" href="assets/resume.pdf" download>Download résumé</a>
+      </nav>
+    </header>
+    <main id="main">
+      <!-- EDIT: Update name, role, location, summary, and links below. -->
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="reveal">
+            <p class="eyebrow">Web Developer · Dehradun, India</p>
+            <h1>Vansh <em>Sharma</em></h1>
+            <p class="lead">Building dependable web applications from database to interface.</p>
+            <p class="intro">
+              I develop PHP and MySQLi applications with secure role-based access, structured CRUD
+              workflows, and responsive front-end experiences.
+            </p>
+            <div class="actions">
+              <a class="button" href="#projects">View projects ↗</a
+              ><a class="text-link" href="mailto:vs8368127@gmail.com">Let’s talk →</a>
+            </div>
+          </div>
+          <aside class="code reveal" aria-label="Developer profile">
+            <div class="window"><i></i><i></i><i></i><small>profile.php</small></div>
+            <pre><b>&lt;?php</b>
+
+<span>// Developer profile</span>
+$developer = [
+  <u>'name'</u>  =&gt; <span class="code-value">'Vansh Sharma'</span>,
+  <u>'role'</u>  =&gt; <span class="code-value">'Web Developer'</span>,
+  <u>'focus'</u> =&gt; [
+    <span class="code-value">'PHP'</span>, <span class="code-value">'MySQLi'</span>,
+    <span class="code-value">'JavaScript'</span>, <span class="code-value">'Responsive UI'</span>
+  ]
+];
+
+<b>?&gt;</b></pre>
+            <p class="status">● Open to collaborative development opportunities</p>
+          </aside>
+        </div>
+      </section>
+      <section class="section ruled" id="about">
+        <div class="container split reveal">
+          <div>
+            <p class="index">01 / About</p>
+            <h2>A practical developer with an end-to-end mindset.</h2>
+          </div>
+          <div class="copy">
+            <p>
+              I’m a web developer with hands-on experience creating PHP and MySQLi applications—from
+              database design and authentication to responsive interface implementation.
+            </p>
+            <p>
+              My work includes leave, RTO, and inventory management systems with role-based access,
+              structured data operations, dashboards, reporting, and mobile-ready layouts. I’m
+              continuing to develop my understanding of MVC-inspired architecture while looking to
+              contribute within a collaborative development team.
+            </p>
+            <p class="location"><b>⌖ Based in</b><br />Dehradun, India</p>
+          </div>
+        </div>
+      </section>
+      <section class="section soft" id="skills">
+        <div class="container reveal">
+          <p class="index">02 / Skills</p>
+          <div class="heading">
+            <h2>Technical toolkit</h2>
+            <p>Technologies and concepts used across my projects and internship work.</p>
+          </div>
+          <div class="skills">
+            <article>
+              <small>01</small>
+              <h3>Languages &amp; concepts</h3>
+              <p>PHP<br />JavaScript<br />SQL<br />OOP Concepts<br />MVC-inspired Architecture</p>
+            </article>
+            <article>
+              <small>02</small>
+              <h3>Front-end</h3>
+              <p>HTML5<br />CSS3<br />Bootstrap 5<br />Responsive Web Design</p>
+            </article>
+            <article>
+              <small>03</small>
+              <h3>Database &amp; CMS</h3>
+              <p>MySQLi<br />CRUD Operations<br />WordPress CMS</p>
+            </article>
+            <article>
+              <small>04</small>
+              <h3>Tools &amp; platforms</h3>
+              <p>XAMPP<br />WAMP<br />Sublime Text<br />Visual Studio<br />Excel<br />Windows</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="experience">
+        <div class="container reveal">
+          <p class="index">03 / Experience</p>
+          <div class="heading">
+            <h2>Professional experience</h2>
+            <p>Building operational web systems across the full development cycle.</p>
+          </div>
+          <article class="experience">
+            <div class="date">Jan 2025 — Jun 2025<br />Dehradun, India</div>
+            <div>
+              <p class="accent">Infonix Service Technology</p>
+              <h3>Web Developer Intern</h3>
+              <p class="copy">
+                Developed full-scale PHP applications for leave and RTO workflows, connecting
+                responsive interfaces with structured database operations and secure access
+                controls.
+              </p>
+              <div class="contributions">
+                <div>
+                  <b>Systems built</b>
+                  <p>
+                    Leave Management and RTO Management applications with dynamic dashboards and
+                    status tracking.
+                  </p>
+                </div>
+                <div>
+                  <b>Core contribution</b>
+                  <p>
+                    Implemented CRUD operations, optimized SQL queries, form validation,
+                    authentication, and role-based access.
+                  </p>
+                </div>
+                <div>
+                  <b>Workflow impact</b>
+                  <p>
+                    Reduced manual leave-approval turnaround time by an estimated 40% and improved
+                    data accuracy across two applications.
+                  </p>
+                </div>
+                <div>
+                  <b>Delivery</b>
+                  <p>
+                    Built consistent, responsive interfaces for desktop and mobile using HTML5,
+                    CSS3, JavaScript, and Bootstrap 5.
+                  </p>
+                </div>
+              </div>
+              <div class="tags">
+                <span>PHP</span><span>MySQLi</span><span>JavaScript</span><span>Bootstrap 5</span
+                ><span>HTML5</span><span>CSS3</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section soft" id="projects">
+        <div class="container reveal">
+          <p class="index">04 / Projects</p>
+          <div class="heading">
+            <h2>Selected projects</h2>
+            <p>
+              Practical systems built around real workflows, clear data handling, and responsive
+              use.
+            </p>
+          </div>
+          <div class="projects">
+            <!-- EDIT: Update project copy, technologies, links, and add images only when verified. -->
+            <article>
+              <b>01</b>
+              <div>
+                <small>Workflow application</small>
+                <h3>Leave Management System</h3>
+                <p>
+                  A web platform for employees to submit and track leave while administrators
+                  review, approve, or reject requests.
+                </p>
+                <ul>
+                  <li>Employee and admin authentication with role-based access control</li>
+                  <li>Leave applications, approval/rejection, history, and status tracking</li>
+                  <li>Responsive interface with JavaScript-driven form validation</li>
+                </ul>
+                <div class="tags">
+                  <span>PHP</span><span>MySQLi</span><span>Bootstrap 5</span><span>JavaScript</span>
+                </div>
+              </div>
+            </article>
+            <article>
+              <b>02</b>
+              <div>
+                <small>Administrative system</small>
+                <h3>RTO Management System</h3>
+                <p>
+                  A management application for vehicle registration and driving-license workflows,
+                  supported by dynamic administrative tracking.
+                </p>
+                <ul>
+                  <li>Modules for user registration, vehicle details, and license applications</li>
+                  <li>Secure login, form validation, and dynamic data handling</li>
+                  <li>Admin dashboards for application tracking and approvals</li>
+                </ul>
+                <div class="tags">
+                  <span>PHP</span><span>MySQLi</span><span>Bootstrap 5</span><span>JavaScript</span>
+                </div>
+              </div>
+            </article>
+            <article>
+              <b>03</b>
+              <div>
+                <small>Inventory &amp; reporting</small>
+                <h3>Inventory Management System with MIS Dashboard</h3>
+                <p>
+                  A role-based application that brings stock, sales, product performance, and
+                  reporting into one operational view.
+                </p>
+                <ul>
+                  <li>Separate access levels for Admin, Special Users, and Users</li>
+                  <li>Inventory, sales, and product-performance dashboards</li>
+                  <li>Daily, weekly, monthly, and custom date-range sales reports</li>
+                  <li>Top 5 Selling Products and category-wise sales breakdowns using SQL</li>
+                  <li>Basic KPI tracking across sales data using SQL and Excel</li>
+                </ul>
+                <div class="project-end">
+                  <div class="tags">
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP</span
+                    ><span>SQL</span>
+                  </div>
+                  <a
+                    class="text-link"
+                    href="https://management-system.infinityfreeapp.com/InventorySystem_PHP/index.php"
+                    target="_blank"
+                    rel="noreferrer"
+                    >View live project ↗</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="education">
+        <div class="container reveal">
+          <p class="index">05 / Education</p>
+          <div class="heading">
+            <h2>Education</h2>
+            <p>Academic background in information technology and foundational studies.</p>
+          </div>
+          <div class="education">
+            <article>
+              <time>2025</time>
+              <div>
+                <h3>B.Sc. Information Technology</h3>
+                <p>SGRR University</p>
+              </div>
+            </article>
+            <article>
+              <time>2022</time>
+              <div>
+                <h3>12th</h3>
+                <p>CBSE Board</p>
+              </div>
+            </article>
+            <article>
+              <time>2020</time>
+              <div>
+                <h3>10th</h3>
+                <p>Uttarakhand Board</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section soft" id="certifications">
+        <div class="container empty reveal">
+          <div>
+            <p class="index">06 / Certifications</p>
+            <h2>Certifications</h2>
+          </div>
+          <p>No certifications are listed on the current résumé.</p>
+        </div>
+      </section>
+      <section class="section" id="strengths">
+        <div class="container reveal">
+          <p class="index">07 / Strengths</p>
+          <div class="heading">
+            <h2>How I contribute</h2>
+            <p>Strengths demonstrated through the work and projects in my résumé.</p>
+          </div>
+          <div class="strengths">
+            <article>
+              <small>01</small>
+              <h3>Full-cycle development</h3>
+              <p>
+                Comfortable moving from database design and SQL through application logic to
+                interface implementation.
+              </p>
+            </article>
+            <article>
+              <small>02</small>
+              <h3>Workflow thinking</h3>
+              <p>
+                Experience translating approval, registration, inventory, and reporting processes
+                into usable web features.
+              </p>
+            </article>
+            <article>
+              <small>03</small>
+              <h3>Structured access</h3>
+              <p>
+                Hands-on work with authentication and role-based access for administrators,
+                employees, and other user levels.
+              </p>
+            </article>
+            <article>
+              <small>04</small>
+              <h3>Responsive delivery</h3>
+              <p>
+                Builds interfaces that retain consistency and functionality across desktop and
+                mobile viewports.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section contact" id="contact">
+        <div class="container contact-grid reveal">
+          <div>
+            <p class="index">08 / Contact</p>
+            <h2>Let’s build something useful.</h2>
+            <p>
+              I’m seeking an opportunity to contribute to a collaborative development team and
+              continue growing as a web developer.
+            </p>
+          </div>
+          <!-- EDIT: Email, phone, LinkedIn, résumé, and add GitHub only when available. -->
+          <div class="contact-links">
+            <a href="mailto:vs8368127@gmail.com"
+              ><span>Email</span><b>vs8368127@gmail.com</b><i>↗</i></a
+            ><a href="tel:+917983403983"><span>Phone</span><b>+91 7983403983</b><i>↗</i></a
+            ><a href="https://linkedin.com/in/vs83" target="_blank" rel="noreferrer"
+              ><span>LinkedIn</span><b>linkedin.com/in/vs83</b><i>↗</i></a
+            ><a href="assets/resume.pdf" download><span>Résumé</span><b>Download PDF</b><i>↓</i></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <p>© <span id="year"></span> Vansh Sharma</p>
+        <p>Web Developer · Dehradun, India</p>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
